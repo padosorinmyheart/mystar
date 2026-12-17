@@ -1,0 +1,6 @@
+*.json
+*.jpeg
+*.jpg
+*.heic
+*.zip
+.DS_Store
